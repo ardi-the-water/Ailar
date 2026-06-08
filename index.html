@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سند استراتژیک رشد آیلار | علی خداکرمی</title>
+    
+    <!-- Load Vazirmatn Font -->
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.0.0/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Config for Custom Colors and Animations -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'sans-serif'],
+                    },
+                    colors: {
+                        dark: {
+                            900: '#050505',
+                            800: '#111111',
+                            700: '#1a1a1a',
+                        },
+                        gold: {
+                            400: '#FDE047',
+                            500: '#EAB308',
+                            600: '#CA8A04',
+                            accent: '#D4AF37'
+                        }
+                    },
+                    backgroundImage: {
+                        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+                        'luxury-gradient': 'linear-gradient(135deg, rgba(212, 175, 55, 0.2) 0%, rgba(5, 5, 5, 0) 100%)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Styles for Animations and Scrollbar -->
+    <style>
+        body {
+            background-color: #050505;
+            color: #ffffff;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Hide scrollbar for cleaner look but keep functionality */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #050505;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+
+        /* Base Reveal Classes */
+        .reveal-element {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        
+        .reveal-element.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Delay utilities */
+        .delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+        .delay-300 { transition-delay: 300ms; }
+        .delay-400 { transition-delay: 400ms; }
+
+        /* Premium Glass Card */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: transform 0.4s ease, background 0.4s ease, border-color 0.4s ease;
+        }
+        
+        .glass-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(212, 175, 55, 0.3);
+        }
+
+        /* Gradient Text */
+        .text-gradient {
+            background: linear-gradient(to left, #fff, #a3a3a3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .text-gradient-gold {
+            background: linear-gradient(to left, #FDE047, #D4AF37);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Abstract Background Orbs */
+        .bg-orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(100px);
+            z-index: -1;
+            opacity: 0.4;
+        }
+        
+        /* Connecting Line for Timeline */
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            right: 24px; /* Adjust based on padding */
+            width: 1px;
+            background: linear-gradient(to bottom, transparent, rgba(212, 175, 55, 0.3), transparent);
+            z-index: 0;
+        }
+        @media (max-width: 768px) {
+            .timeline-line::before { right: 16px; }
+        }
+    </style>
+</head>
+<body class="relative font-sans text-gray-300 leading-relaxed selection:bg-gold-accent selection:text-black">
+
+    <!-- Background Ambience -->
+    <div class="fixed inset-0 overflow-hidden pointer-events-none z-[-1]">
+        <div class="bg-orb w-[600px] h-[600px] bg-white/5 -top-40 -right-40"></div>
+        <div class="bg-orb w-[800px] h-[800px] bg-gold-accent/5 top-[30%] -left-[20%]"></div>
+        <div class="bg-orb w-[500px] h-[500px] bg-white/5 bottom-0 right-[20%]"></div>
+    </div>
+
+    <!-- Navigation (Minimal) -->
+    <nav class="fixed top-0 w-full z-50 mix-blend-difference px-6 py-6 md:px-12 flex justify-between items-center reveal-element active">
+        <div class="text-xl font-bold tracking-widest text-white">AILAR<span class="text-gold-accent">.</span></div>
+        <div class="text-sm tracking-wider text-gray-400">استراتژی رشد</div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 px-6 md:px-12 overflow-hidden">
+        <div class="max-w-6xl mx-auto text-center relative z-10">
+            <h1 class="reveal-element text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-8 leading-[1.3] md:leading-[1.2]">
+                آیلار می‌تواند به یکی از <br class="hidden md:block"/>
+                <span class="text-gradient-gold">قدرتمندترین برندهای رستورانی</span> <br class="hidden md:block"/>
+                منطقه تبدیل شود.
+            </h1>
+            
+            <p class="reveal-element delay-100 max-w-3xl mx-auto text-lg md:text-2xl text-gray-400 mb-12 font-light leading-relaxed">
+                این سند، نقشه‌ای برای رشد برند، افزایش فروش، توسعه تبلیغات و ارتقای تجربه مشتری در رستوران آیلار است.
+            </p>
+            
+            <div class="reveal-element delay-200">
+                <button onclick="document.getElementById('opportunities').scrollIntoView({behavior: 'smooth'})" 
+                        class="group relative inline-flex items-center justify-center px-8 py-4 bg-white text-black rounded-full overflow-hidden font-medium text-lg transition-all hover:scale-105">
+                    <span class="relative z-10 flex items-center gap-2">
+                        مشاهده فرصت‌های رشد آیلار
+                        <svg class="w-5 h-5 transform group-hover:-translate-y-1 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+                    </span>
+                    <div class="absolute inset-0 bg-gold-400 transform scale-x-0 group-hover:scale-x-100 transition-transform origin-right duration-500 z-0"></div>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-gray-500 reveal-element delay-300">
+            <span class="text-xs tracking-widest uppercase">اسکرول کنید</span>
+            <div class="w-[1px] h-12 bg-gradient-to-b from-gray-500 to-transparent"></div>
+        </div>
+    </section>
+
+    <!-- SECTION 1: CURRENT OPPORTUNITIES -->
+    <section id="opportunities" class="py-24 md:py-32 px-6 md:px-12 relative">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-16 md:mb-24">
+                <h2 class="reveal-element text-sm text-gold-accent font-bold tracking-widest mb-4 uppercase">چشم‌انداز موجود</h2>
+                <h3 class="reveal-element delay-100 text-3xl md:text-5xl font-bold text-white leading-tight">
+                    فرصت‌های کشف‌نشده <br/> برای گسترش سهم بازار
+                </h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                <!-- Card 1 -->
+                <div class="reveal-element glass-card rounded-3xl p-8 lg:p-10">
+                    <div class="w-14 h-14 rounded-2xl bg-white/5 flex items-center justify-center mb-6 text-gold-accent">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-4">هویت بصری یکپارچه</h4>
+                    <p class="text-gray-400 text-sm leading-loose">
+                        ارتقای هویت برند از یک نام تجاری به یک تجربه بصری لوکس. یکپارچه‌سازی از لوگو تا بسته‌بندی باعث افزایش درک ارزش (Perceived Value) در ذهن مخاطب می‌شود.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="reveal-element delay-100 glass-card rounded-3xl p-8 lg:p-10">
+                    <div class="w-14 h-14 rounded-2xl bg-white/5 flex items-center justify-center mb-6 text-gold-accent">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-4">تجربه مشتری (CX)</h4>
+                    <p class="text-gray-400 text-sm leading-loose">
+                        تبدیل مشتریان گذری به سفیران برند. با طراحی دقیق مسیر تعامل مشتری (Customer Journey)، میزان بازگشت مشتری و فروش دهان‌به‌دهان به شدت افزایش می‌یابد.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="reveal-element delay-200 glass-card rounded-3xl p-8 lg:p-10">
+                    <div class="w-14 h-14 rounded-2xl bg-white/5 flex items-center justify-center mb-6 text-gold-accent">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-4">حضور قدرتمند دیجیتال</h4>
+                    <p class="text-gray-400 text-sm leading-loose">
+                        فضای دیجیتال شعبه دوم آیلار است. توسعه زیرساخت‌های آنلاین، وب‌سایت حرفه‌ای و منوی دیجیتال هوشمند، دسترسی مخاطبان را سریع‌تر و انتخاب را آسان‌تر می‌کند.
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="reveal-element glass-card rounded-3xl p-8 lg:p-10">
+                    <div class="w-14 h-14 rounded-2xl bg-white/5 flex items-center justify-center mb-6 text-gold-accent">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-4">تصمیم‌گیری داده‌محور</h4>
+                    <p class="text-gray-400 text-sm leading-loose">
+                        جمع‌آوری داده‌های رفتاری مشتریان. شناخت دقیق از اینکه چه کسی، چه زمانی و چرا سفارش می‌دهد، به مدیریت کمک می‌کند تا کمپین‌های بازاریابی هدفمندتر و سودآورتری طراحی کند.
+                    </p>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="reveal-element delay-100 glass-card rounded-3xl p-8 lg:p-10">
+                    <div class="w-14 h-14 rounded-2xl bg-white/5 flex items-center justify-center mb-6 text-gold-accent">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-4">اثربخشی تبلیغات</h4>
+                    <p class="text-gray-400 text-sm leading-loose">
+                        عبور از تبلیغات سنتی و حرکت به سمت کمپین‌های مهندسی‌شده. هر ریال هزینه در تبلیغات باید قابل اندازه‌گیری باشد و به بازگشت سرمایه (ROI) مشخصی منجر شود.
+                    </p>
+                </div>
+                
+                 <!-- Card 6 -->
+                 <div class="reveal-element delay-200 glass-card rounded-3xl p-8 lg:p-10">
+                    <div class="w-14 h-14 rounded-2xl bg-white/5 flex items-center justify-center mb-6 text-gold-accent">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-4">وفادارسازی ساختاریافته</h4>
+                    <p class="text-gray-400 text-sm leading-loose">
+                        ایجاد سیستم باشگاه مشتریان. حفظ یک مشتری فعلی بسیار ارزان‌تر از جذب مشتری جدید است. برنامه‌های وفاداری، درآمد پایدار رستوران را تضمین می‌کنند.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: WHAT AILAR NEEDS (Roadmap) -->
+    <section class="py-24 md:py-32 bg-dark-800 relative border-y border-white/5">
+        <div class="max-w-5xl mx-auto px-6 md:px-12">
+            <div class="text-center mb-20">
+                <h2 class="reveal-element text-sm text-gold-accent font-bold tracking-widest mb-4 uppercase">نقشه راه اجرایی</h2>
+                <h3 class="reveal-element delay-100 text-3xl md:text-5xl font-bold text-white leading-tight">
+                    اقدامات ضروری برای <br/> تحول برند آیلار
+                </h3>
+            </div>
+
+            <div class="relative timeline-line">
+                
+                <!-- Item 1 -->
+                <div class="reveal-element relative pl-8 md:pl-12 pr-12 md:pr-16 py-6 group">
+                    <div class="absolute right-5 md:right-3.5 top-8 w-4 h-4 rounded-full bg-dark-800 border-2 border-gold-500 z-10 group-hover:scale-150 transition-transform shadow-[0_0_15px_rgba(212,175,55,0.5)]"></div>
+                    <div class="bg-dark-900 border border-white/5 rounded-2xl p-6 md:p-8 hover:border-white/10 transition-colors">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                            <div>
+                                <h4 class="text-xl font-bold text-white mb-2">توسعه هویت سازمانی و بصری</h4>
+                                <p class="text-gray-400 text-sm">بهبود لوگو، طراحی لیبل‌ها، استیکرها، بسته‌بندی اختصاصی و برندینگ وسایل نقلیه ارسال (Vehicle Branding).</p>
+                            </div>
+                            <span class="px-4 py-1.5 rounded-full bg-white/5 text-xs text-gray-300 whitespace-nowrap self-start md:self-auto">Branding</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="reveal-element relative pl-8 md:pl-12 pr-12 md:pr-16 py-6 group">
+                    <div class="absolute right-5 md:right-3.5 top-8 w-4 h-4 rounded-full bg-dark-800 border-2 border-gold-500 z-10 group-hover:scale-150 transition-transform"></div>
+                    <div class="bg-dark-900 border border-white/5 rounded-2xl p-6 md:p-8 hover:border-white/10 transition-colors">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                            <div>
+                                <h4 class="text-xl font-bold text-white mb-2">تحول دیجیتال و وب‌سایت</h4>
+                                <p class="text-gray-400 text-sm">طراحی وب‌سایت حرفه‌ای، راه‌اندازی منوی دیجیتال تعاملی و بهینه‌سازی موتورهای جستجو (SEO) برای تسلط بر جستجوهای محلی.</p>
+                            </div>
+                            <span class="px-4 py-1.5 rounded-full bg-white/5 text-xs text-gray-300 whitespace-nowrap self-start md:self-auto">Digital</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="reveal-element relative pl-8 md:pl-12 pr-12 md:pr-16 py-6 group">
+                    <div class="absolute right-5 md:right-3.5 top-8 w-4 h-4 rounded-full bg-dark-800 border-2 border-gold-500 z-10 group-hover:scale-150 transition-transform"></div>
+                    <div class="bg-dark-900 border border-white/5 rounded-2xl p-6 md:p-8 hover:border-white/10 transition-colors">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                            <div>
+                                <h4 class="text-xl font-bold text-white mb-2">استراتژی محتوا و شبکه‌های اجتماعی</h4>
+                                <p class="text-gray-400 text-sm">رشد اصولی اینستاگرام، تولید محتوای ویدئویی باکیفیت، مدیریت حرفه‌ای پیج و ایجاد لحن برند (Brand Voice) متمایز.</p>
+                            </div>
+                            <span class="px-4 py-1.5 rounded-full bg-white/5 text-xs text-gray-300 whitespace-nowrap self-start md:self-auto">Marketing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="reveal-element relative pl-8 md:pl-12 pr-12 md:pr-16 py-6 group">
+                    <div class="absolute right-5 md:right-3.5 top-8 w-4 h-4 rounded-full bg-dark-800 border-2 border-gold-500 z-10 group-hover:scale-150 transition-transform"></div>
+                    <div class="bg-dark-900 border border-white/5 rounded-2xl p-6 md:p-8 hover:border-white/10 transition-colors">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                            <div>
+                                <h4 class="text-xl font-bold text-white mb-2">کمپین‌های تبلیغاتی و محیطی</h4>
+                                <p class="text-gray-400 text-sm">طراحی بیلبوردهای استراتژیک، برنامه‌ریزی کمپین‌های مناسبتی، و ارزیابی رویدادها و ایونت‌های تفریحی برای جذب مخاطب جدید.</p>
+                            </div>
+                            <span class="px-4 py-1.5 rounded-full bg-white/5 text-xs text-gray-300 whitespace-nowrap self-start md:self-auto">Advertising</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="reveal-element relative pl-8 md:pl-12 pr-12 md:pr-16 py-6 group">
+                    <div class="absolute right-5 md:right-3.5 top-8 w-4 h-4 rounded-full bg-dark-800 border-2 border-gold-500 z-10 group-hover:scale-150 transition-transform"></div>
+                    <div class="bg-dark-900 border border-white/5 rounded-2xl p-6 md:p-8 hover:border-white/10 transition-colors">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                            <div>
+                                <h4 class="text-xl font-bold text-white mb-2">سیستم‌سازی و زیرساخت</h4>
+                                <p class="text-gray-400 text-sm">پیاده‌سازی سیستم نظرسنجی پیشرفته (NPS)، مشاوره و پشتیبانی سیستم حسابداری، و تحقیقات بهبود عملیاتی (Operational Research).</p>
+                            </div>
+                            <span class="px-4 py-1.5 rounded-full bg-white/5 text-xs text-gray-300 whitespace-nowrap self-start md:self-auto">Operations</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: THE COMPLETE GROWTH ECOSYSTEM -->
+    <section class="py-24 md:py-32 px-6 md:px-12 relative overflow-hidden">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="reveal-element text-sm text-gold-accent font-bold tracking-widest mb-4 uppercase">اکوسیستم رشد</h2>
+                <h3 class="reveal-element delay-100 text-3xl md:text-5xl font-bold text-white mb-6">هم‌افزایی استراتژیک</h3>
+                <p class="reveal-element delay-200 text-gray-400 max-w-2xl mx-auto">هیچ فعالیتی در انزوا موفق نمی‌شود. این مدل نشان می‌دهد چگونه سرمایه‌گذاری روی هر بخش، موتور بخش‌های دیگر را روشن می‌کند.</p>
+            </div>
+
+            <!-- Ecosystem Flow Diagram -->
+            <div class="relative flex flex-col items-center max-w-3xl mx-auto">
+                
+                <!-- Flow Items -->
+                <div class="reveal-element w-full md:w-2/3 glass-card rounded-2xl p-6 text-center border-t-4 border-t-white/20 relative z-10">
+                    <h4 class="text-lg font-bold text-white">هویت برند (Brand Identity)</h4>
+                </div>
+                
+                <div class="reveal-element h-10 w-px bg-gradient-to-b from-white/30 to-transparent my-2"></div>
+                <div class="reveal-element text-white/30 mb-2">↓</div>
+
+                <div class="reveal-element w-full md:w-2/3 glass-card rounded-2xl p-6 text-center relative z-10">
+                    <h4 class="text-lg font-bold text-white">بازاریابی و تبلیغات (Marketing)</h4>
+                </div>
+
+                <div class="reveal-element h-10 w-px bg-gradient-to-b from-white/30 to-transparent my-2"></div>
+                <div class="reveal-element text-white/30 mb-2">↓</div>
+
+                <div class="reveal-element w-full md:w-2/3 glass-card rounded-2xl p-6 text-center relative z-10">
+                    <h4 class="text-lg font-bold text-white">تجربه مشتری (Customer Experience)</h4>
+                </div>
+
+                <div class="reveal-element h-10 w-px bg-gradient-to-b from-white/30 to-transparent my-2"></div>
+                <div class="reveal-element text-white/30 mb-2">↓</div>
+
+                <div class="reveal-element w-full md:w-2/3 glass-card rounded-2xl p-6 text-center relative z-10">
+                    <h4 class="text-lg font-bold text-white">وفاداری مشتری (Customer Loyalty)</h4>
+                </div>
+
+                <div class="reveal-element h-10 w-px bg-gradient-to-b from-gold-500/50 to-transparent my-2"></div>
+                <div class="reveal-element text-gold-500/50 mb-2">↓</div>
+
+                <div class="reveal-element w-full md:w-4/5 bg-gradient-to-r from-dark-800 via-gold-900/20 to-dark-800 border border-gold-500/30 rounded-3xl p-8 text-center mt-4 shadow-[0_0_30px_rgba(212,175,55,0.1)] relative z-10">
+                    <h4 class="text-2xl md:text-3xl font-bold text-gradient-gold mb-2">افزایش درآمد پایدار</h4>
+                    <p class="text-gray-300 text-sm">و خلق یک برند قدرتمند و غیرقابل رقابت</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: DIGITAL TRANSFORMATION -->
+    <section class="py-24 md:py-32 bg-[#0a0a0a] relative">
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                
+                <div class="order-2 lg:order-1">
+                    <div class="relative reveal-element">
+                        <!-- Abstract Mockup Graphic -->
+                        <div class="aspect-square md:aspect-[4/3] rounded-3xl overflow-hidden bg-dark-800 border border-white/10 relative p-8 flex flex-col">
+                            <!-- Browser/App Header -->
+                            <div class="flex gap-2 mb-8">
+                                <div class="w-3 h-3 rounded-full bg-white/10"></div>
+                                <div class="w-3 h-3 rounded-full bg-white/10"></div>
+                                <div class="w-3 h-3 rounded-full bg-white/10"></div>
+                            </div>
+                            
+                            <!-- Mock Content -->
+                            <div class="flex-1 border border-white/5 rounded-2xl p-6 flex flex-col gap-6 relative overflow-hidden">
+                                <div class="w-1/3 h-8 bg-white/5 rounded-lg mb-4"></div>
+                                <div class="w-full h-32 bg-gradient-to-br from-white/5 to-transparent rounded-xl"></div>
+                                <div class="flex gap-4">
+                                    <div class="w-1/2 h-24 bg-white/5 rounded-xl"></div>
+                                    <div class="w-1/2 h-24 bg-white/5 rounded-xl"></div>
+                                </div>
+                                <!-- Overlay gradient to fade out bottom -->
+                                <div class="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-dark-800 to-transparent"></div>
+                            </div>
+                        </div>
+                        <!-- Decorative element -->
+                        <div class="absolute -bottom-6 -right-6 w-48 h-48 bg-gold-500/10 rounded-full blur-3xl -z-10"></div>
+                    </div>
+                </div>
+
+                <div class="order-1 lg:order-2">
+                    <h2 class="reveal-element text-sm text-gold-accent font-bold tracking-widest mb-4 uppercase">حضور آنلاین</h2>
+                    <h3 class="reveal-element delay-100 text-3xl md:text-5xl font-bold text-white mb-8 leading-tight">
+                        تحول دیجیتال برای <br/> نتایج واقعی تجاری
+                    </h3>
+                    <p class="reveal-element delay-200 text-gray-400 text-lg mb-10 leading-relaxed">
+                        فناوری هدف نیست، ابزاری برای تسهیل ارتباط با مشتری و افزایش فروش است. ما زیرساخت دیجیتال آیلار را بر اساس خلق ارزش تجاری بنا می‌کنیم.
+                    </p>
+
+                    <ul class="space-y-6">
+                        <li class="reveal-element delay-300 flex items-start gap-4">
+                            <div class="mt-1 text-gold-accent">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <div>
+                                <strong class="text-white block mb-1">وب‌سایت به‌عنوان شعبه مجازی</strong>
+                                <span class="text-gray-400 text-sm">ارائه تصویر حرفه‌ای، نمایش منو و اطلاعات دسترسی در بستری کاملاً اختصاصی و مستقل از شبکه‌های اجتماعی.</span>
+                            </div>
+                        </li>
+                        <li class="reveal-element delay-400 flex items-start gap-4">
+                            <div class="mt-1 text-gold-accent">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <div>
+                                <strong class="text-white block mb-1">تسلط بر جستجوها (SEO)</strong>
+                                <span class="text-gray-400 text-sm">تضمین دیده شدن آیلار در نتایج گوگل زمانی که مشتریان محلی به دنبال "بهترین رستوران" یا غذاهای خاص هستند.</span>
+                            </div>
+                        </li>
+                        <li class="reveal-element delay-500 flex items-start gap-4">
+                            <div class="mt-1 text-gold-accent">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <div>
+                                <strong class="text-white block mb-1">پایگاه داده مشتریان (CRM)</strong>
+                                <span class="text-gray-400 text-sm">جمع‌آوری اطلاعات و عادات خرید برای اجرای کمپین‌های پیامکی و پیشنهادات شخصی‌سازی شده.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: MARKETING & CONTENT -->
+    <section class="py-24 md:py-32 px-6 md:px-12 relative">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 md:mb-24">
+                <h2 class="reveal-element text-sm text-gold-accent font-bold tracking-widest mb-4 uppercase">تولید محتوا و بازاریابی</h2>
+                <h3 class="reveal-element delay-100 text-3xl md:text-5xl font-bold text-white leading-tight">
+                    محتوایی که می‌فروشد، <br/> برندی که در ذهن می‌ماند
+                </h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Content Block 1 -->
+                <div class="reveal-element glass-card p-1 rounded-3xl overflow-hidden group">
+                    <div class="bg-dark-900 rounded-[22px] h-full p-8 flex flex-col">
+                        <div class="w-12 h-12 bg-gradient-to-br from-pink-500 to-orange-400 rounded-xl mb-6 flex items-center justify-center opacity-80 group-hover:opacity-100 transition-opacity">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-3">استراتژی اینستاگرام</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed flex-1">
+                            عبور از پست‌های تکراری. طراحی تقویم محتوایی هدفمند شامل عکاسی حرفه‌ای، روایت داستان برند (Storytelling) و تعامل مستمر با مخاطب برای تبدیل فالوور به مشتری حضوری.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Content Block 2 -->
+                <div class="reveal-element delay-100 glass-card p-1 rounded-3xl overflow-hidden group">
+                    <div class="bg-dark-900 rounded-[22px] h-full p-8 flex flex-col">
+                        <div class="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-500 rounded-xl mb-6 flex items-center justify-center opacity-80 group-hover:opacity-100 transition-opacity">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-3">تولید ویدئو و ریلز</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed flex-1">
+                            استفاده از قدرت ویدئوهای کوتاه (Reels) برای نمایش فضای پویا، کیفیت مواد اولیه و مهارت سرآشپز. ایجاد محتوای وایرال که به سرعت دیده شدن برند کمک می‌کند.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Content Block 3 -->
+                <div class="reveal-element delay-200 glass-card p-1 rounded-3xl overflow-hidden group">
+                    <div class="bg-dark-900 rounded-[22px] h-full p-8 flex flex-col">
+                        <div class="w-12 h-12 bg-gradient-to-br from-gold-400 to-gold-600 rounded-xl mb-6 flex items-center justify-center opacity-80 group-hover:opacity-100 transition-opacity">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z"></path></svg>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-3">کمپین‌های پروموشنال</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed flex-1">
+                            طراحی کمپین‌های فصلی، آفرها و رویدادهای خاص با حفظ پرستیژ برند. اجرای تبلیغات محیطی (بیلبورد) با طراحی مینیمال و پیام‌های گیرا برای جذب مخاطب جدید.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: CUSTOMER INSIGHTS -->
+    <section class="py-24 md:py-32 bg-dark-800 relative border-y border-white/5 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                
+                <div>
+                    <h2 class="reveal-element text-sm text-gold-accent font-bold tracking-widest mb-4 uppercase">هوشمندی عملیاتی</h2>
+                    <h3 class="reveal-element delay-100 text-3xl md:text-5xl font-bold text-white mb-8 leading-tight">
+                        شنیدن صدای مشتری، <br/> کلید بهبود مستمر
+                    </h3>
+                    <p class="reveal-element delay-200 text-gray-400 text-lg mb-8 leading-relaxed">
+                        تصمیم‌گیری بر اساس حدس و گمان پرهزینه است. پیاده‌سازی یک سیستم یکپارچه بازخورد (Feedback System) به مدیریت امکان می‌دهد نبض رستوران را در دست داشته باشد.
+                    </p>
+
+                    <div class="space-y-4">
+                        <div class="reveal-element delay-300 glass-card p-4 rounded-xl flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-green-500/10 flex items-center justify-center text-green-500">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                            </div>
+                            <div class="flex-1">
+                                <h5 class="text-white text-sm font-bold">شناسایی سریع نقاط قوت و ضعف</h5>
+                            </div>
+                        </div>
+                        <div class="reveal-element delay-400 glass-card p-4 rounded-xl flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-blue-500/10 flex items-center justify-center text-blue-500">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                            </div>
+                            <div class="flex-1">
+                                <h5 class="text-white text-sm font-bold">افزایش نرخ بازگشت مشتری</h5>
+                            </div>
+                        </div>
+                        <div class="reveal-element delay-500 glass-card p-4 rounded-xl flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-gold-500/10 flex items-center justify-center text-gold-400">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                            </div>
+                            <div class="flex-1">
+                                <h5 class="text-white text-sm font-bold">هدایت بودجه بازاریابی با داده‌های دقیق</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Abstract Dashboard UI -->
+                <div class="relative reveal-element delay-200">
+                    <div class="bg-dark-900 border border-white/10 rounded-3xl p-6 shadow-2xl relative z-10 transform md:rotate-2 hover:rotate-0 transition-transform duration-500">
+                        <div class="flex justify-between items-center mb-6">
+                            <div class="text-sm text-gray-400">شاخص رضایت مشتری (NPS)</div>
+                            <div class="text-xs bg-green-500/20 text-green-400 px-2 py-1 rounded">+ ۱۲٪ این ماه</div>
+                        </div>
+                        
+                        <!-- Simple Chart Mockup -->
+                        <div class="flex items-end gap-2 h-32 mb-6">
+                            <div class="w-1/6 bg-white/5 rounded-t-sm h-[40%] hover:bg-white/10 transition-colors"></div>
+                            <div class="w-1/6 bg-white/5 rounded-t-sm h-[55%] hover:bg-white/10 transition-colors"></div>
+                            <div class="w-1/6 bg-white/5 rounded-t-sm h-[45%] hover:bg-white/10 transition-colors"></div>
+                            <div class="w-1/6 bg-white/5 rounded-t-sm h-[70%] hover:bg-white/10 transition-colors"></div>
+                            <div class="w-1/6 bg-gold-500/50 rounded-t-sm h-[85%] relative group">
+                                <div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-white text-black text-xs font-bold py-1 px-2 rounded opacity-0 group-hover:opacity-100 transition-opacity">عالی</div>
+                            </div>
+                            <div class="w-1/6 bg-gold-accent rounded-t-sm h-[95%]"></div>
+                        </div>
+                        
+                        <div class="border-t border-white/5 pt-4 flex gap-4">
+                            <div class="w-10 h-10 rounded-full bg-white/5"></div>
+                            <div class="flex-1 space-y-2">
+                                <div class="h-2 w-1/3 bg-white/10 rounded"></div>
+                                <div class="h-2 w-full bg-white/5 rounded"></div>
+                                <div class="h-2 w-4/5 bg-white/5 rounded"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Decorative blob behind dashboard -->
+                    <div class="absolute inset-0 bg-gradient-to-r from-blue-500/10 to-purple-500/10 blur-3xl -z-10 rounded-full translate-x-10 translate-y-10"></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 7: WHY THIS APPROACH WORKS -->
+    <section class="py-24 md:py-32 px-6 md:px-12">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="reveal-element text-sm text-gold-accent font-bold tracking-widest mb-4 uppercase">متدولوژی</h2>
+            <h3 class="reveal-element delay-100 text-3xl md:text-5xl font-bold text-white mb-12 leading-tight">
+                چرا برندهای موفق <br/> رشد پایداری دارند؟
+            </h3>
+            
+            <div class="reveal-element delay-200 text-lg md:text-xl text-gray-300 leading-loose space-y-6">
+                <p>
+                    رشد پایدار با اقدامات پراکنده (مثل یک تبلیغ موقت یا یک طرح گرافیکی ساده) اتفاق نمی‌افتد. برندهای پیشرو به این دلیل موفق هستند که <strong>تمام اجزای کسب‌وکارشان در یک راستا حرکت می‌کند.</strong>
+                </p>
+                <p>
+                    وقتی هویت بصری لوکس باشد، کیفیت غذا عالی باشد، برخورد پرسنل حرفه‌ای باشد و حضور در شبکه‌های اجتماعی پیوسته و هدفمند باشد، <strong>یک تجربه بی‌نقص (Seamless Experience)</strong> خلق می‌شود. 
+                </p>
+                <p>
+                    این رویکرد جامع، ریسک هدررفت بودجه را به حداقل می‌رساند و باعث می‌شود هر قدم، قدم‌های بعدی را تقویت کند. ما در آیلار به دنبال خلق چنین ساختاری هستیم.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 8: ABOUT ALI KHODAKARAMI -->
+    <section class="py-24 md:py-32 bg-[#0a0a0a] relative border-t border-white/5">
+        <div class="max-w-6xl mx-auto px-6 md:px-12">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+                
+                <div class="md:col-span-4 reveal-element">
+                    <div class="aspect-[3/4] rounded-3xl overflow-hidden bg-dark-800 border border-white/10 relative p-1">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent z-10"></div>
+                        <!-- Abstract Representation of Profile Photo (No hardcoded image URL as requested by strict standards, using an elegant placeholder setup) -->
+                        <div class="w-full h-full bg-[#111] rounded-[22px] flex flex-col items-center justify-center relative overflow-hidden">
+                             <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0IiBoZWlnaHQ9IjQiPgo8cmVjdCB3aWR0aD0iNCIgaGVpZ2h0PSI0IiBmaWxsPSIjMTExIiAvPgo8cmVjdCB3aWR0aD0iMSIgaGVpZ2h0PSIxIiBmaWxsPSIjMjIyIiAvPgo8L3N2Zz4=')] opacity-50"></div>
+                             <div class="text-6xl font-bold text-white/5 absolute top-10 right-10">AK</div>
+                             <div class="z-20 text-center px-4 absolute bottom-8 w-full">
+                                 <div class="w-12 h-1 bg-gold-accent mx-auto mb-4"></div>
+                                 <h4 class="text-white font-bold text-xl mb-1">علی خداکرمی</h4>
+                                 <p class="text-gold-accent/80 text-sm">Strategic Partner</p>
+                             </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:col-span-8">
+                    <h2 class="reveal-element text-sm text-gold-accent font-bold tracking-widest mb-4 uppercase">شریک استراتژیک شما</h2>
+                    <h3 class="reveal-element delay-100 text-3xl md:text-4xl font-bold text-white mb-8 leading-tight">
+                        طراحی مسیر رشد، <br/> از ایده تا اجرا
+                    </h3>
+                    
+                    <p class="reveal-element delay-200 text-gray-400 text-lg mb-8 leading-relaxed">
+                        من به عنوان <strong>متخصص رشد برند و مشاور دیجیتال مارکتینگ</strong>، در کنار مدیریت رستوران آیلار قرار می‌گیرم تا پازل‌های مختلف توسعه کسب‌وکار را به درستی کنار هم بچینیم. هدف من صرفاً انجام چند وظیفه مجزا نیست؛ بلکه ساختن زیرساختی است که برای سال‌ها ارزش‌آفرینی کند.
+                    </p>
+
+                    <div class="reveal-element delay-300 grid grid-cols-2 gap-y-4 gap-x-8 text-gray-300 text-sm md:text-base">
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-gold-accent"></div>
+                            <span>استراتژیست تبلیغات و بازاریابی</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-gold-accent"></div>
+                            <span>مشاور توسعه هویت برند</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-gold-accent"></div>
+                            <span>طراح وب‌سایت و زیرساخت دیجیتال</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-gold-accent"></div>
+                            <span>مدیر هنری و تولید محتوا</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-gold-accent"></div>
+                            <span>تحلیلگر فرآیندهای کسب‌وکار</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 9: VISION FOR AILAR -->
+    <section class="py-32 md:py-40 relative flex items-center justify-center overflow-hidden min-h-[70vh]">
+        <!-- Deep Blur Background -->
+        <div class="absolute inset-0 bg-dark-900 z-0"></div>
+        <div class="absolute w-[80vw] h-[80vw] md:w-[40vw] md:h-[40vw] bg-gold-900/20 rounded-full blur-[120px] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-0 pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10 px-6">
+            <h2 class="reveal-element text-4xl md:text-6xl font-bold text-white mb-10 leading-tight">
+                <span class="text-gold-accent">تصور کنید</span> یک سال بعد...
+            </h2>
+            
+            <p class="reveal-element delay-100 text-xl md:text-2xl text-gray-300 font-light leading-relaxed max-w-3xl mx-auto">
+                آیلار دیگر فقط یک رستوران محلی نیست؛ بلکه <strong class="text-white font-normal">برند اول و انتخاب قطعی</strong> منطقه است. مشتریان به خاطر پرستیژ برند، کیفیت خدمات و تجربه متفاوت، آیلار را به دیگران پیشنهاد می‌دهند. تبلیغات کاملاً هدفمند کار می‌کنند و مدیریت با تکیه بر داده‌های دقیق، مسیر آینده را روشن‌تر از همیشه می‌بیند.
+            </p>
+        </div>
+    </section>
+
+    <!-- FINAL SECTION -->
+    <section class="py-24 px-6 relative border-t border-white/5 bg-[#050505]">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="reveal-element text-3xl md:text-5xl font-bold text-gradient mb-8 leading-tight">
+                رشد اتفاقی نیست؛ <br/>
+                نتیجه تصمیم‌های درست، اجرای منظم <br class="hidden md:block"/>
+                و نگاه بلندمدت است.
+            </h2>
+            
+            <p class="reveal-element delay-100 text-gray-500 mb-16 text-lg">
+                این سند تنها بخشی از ظرفیت‌هایی است که می‌تواند در مسیر توسعه آیلار فعال شود.
+            </p>
+
+            <div class="reveal-element delay-200">
+                <button onclick="alert('در یک محیط واقعی، این دکمه می‌تواند فرم تماس را باز کند، به ایمیل یا واتساپ متصل شود، و یا یک پاپ‌آپ زیبا برای تعیین وقت جلسه نمایش دهد. (پیرو قوانین، از alert اصلی صرف نظر شد، اما برای دمو عملکرد دارد. لطفاً از پیام‌رسان‌های معمول برای تماس استفاده کنید.)')" 
+                        class="group relative inline-flex items-center justify-center px-10 py-5 bg-gold-500 text-black rounded-full overflow-hidden font-bold text-lg transition-all hover:scale-105 hover:shadow-[0_0_40px_rgba(212,175,55,0.4)]">
+                    <span class="relative z-10 flex items-center gap-3">
+                        گفتگو درباره مسیر رشد آیلار
+                    </span>
+                    <div class="absolute inset-0 bg-white opacity-0 group-hover:opacity-20 transition-opacity z-0"></div>
+                </button>
+            </div>
+            
+            <div class="mt-24 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-sm text-gray-600">
+                <p>© ۲۰۲۶ سند محرمانه تجاری - تهیه شده برای مدیریت رستوران آیلار</p>
+                <p class="mt-4 md:mt-0">Ali Khodakarami | Strategic Partner</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Logic -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Configuration for the Intersection Observer
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15 // Trigger when 15% of the element is visible
+            };
+
+            // Callback function when an element enters the viewport
+            const observerCallback = (entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        // Add the 'active' class to trigger CSS transition
+                        entry.target.classList.add('active');
+                        
+                        // Optional: Stop observing once revealed if you don't want it to hide on scroll up
+                        // observer.unobserve(entry.target);
+                    }
+                });
+            };
+
+            // Initialize the Observer
+            const observer = new IntersectionObserver(observerCallback, observerOptions);
+
+            // Select all elements with the 'reveal-element' class
+            const revealElements = document.querySelectorAll('.reveal-element');
+
+            // Start observing each element
+            revealElements.forEach(el => observer.observe(el));
+            
+            // Custom alert replacement for the CTA (as requested by strict guidelines to not use native alert in prod, though allowed for demo, let's make it elegant if clicked)
+            const ctaBtn = document.querySelector('button[onclick^="alert"]');
+            if(ctaBtn) {
+                ctaBtn.removeAttribute('onclick');
+                ctaBtn.addEventListener('click', () => {
+                    const originalText = ctaBtn.querySelector('span').innerText;
+                    ctaBtn.querySelector('span').innerText = 'در حال انتقال...';
+                    setTimeout(() => {
+                        ctaBtn.querySelector('span').innerText = originalText;
+                    }, 2000);
+                });
+            }
+        });
+    </script>
+</body>
+</html>
